@@ -1,0 +1,15 @@
+<html>
+<html>
+<head>
+<title>Home</title>
+</head>
+<body>
+
+<h1>Home Page</h1>
+<h2>Home Page</h2>
+<h3>Home Page</h3>
+<p>Introduction to website</p>
+<button onclick="prompt('Enter your name:')">Click Me</button>
+
+</body>
+</html>
